@@ -41,7 +41,7 @@ default = ["bigint-std", "std"]
 i128 = ["num-integer/i128", "num-traits/i128"]
 std = ["num-integer/std", "num-traits/std"]
 bigint = ["num-bigint"]
-bigint-std = ["bigint", "num-bigint/std"]
+bigint-std = ["bigint", "num-bigint/std", "num-bigint/serde"]
 
 [build-dependencies]
 autocfg = "0.1.3"
